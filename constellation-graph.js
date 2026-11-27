@@ -226,7 +226,8 @@
             { id: "proj-content", label: "Video Editing & AI Content", cluster: "projects", type: "item", radius: 13, icon: "🎬", role: "Short-Form Production & Strategy", summary: "4 years of professional video editing using CapCut Pro. Managed TikTok accounts, implemented AI-powered scripting, ideation, and trend-based viral production.", metrics: { degree: 2 }, tags: ["CapCut Pro", "TikTok Growth", "AI Scripting", "Viral Video", "Content Strategy"] },
             { id: "proj-data-label", label: "AI Data Labeling & Review", cluster: "projects", type: "item", radius: 12, icon: "🏷️", role: "Annotation & QA Platform", summary: "High-accuracy image annotation and dataset validation platform for machine learning pipelines with rigorous quality assurance workflows.", metrics: { degree: 2 }, tags: ["Data Annotation", "QA Pipelines", "Python", "Training Data"] },
             { id: "proj-yolo-api", label: "YOLOv8 Inference API Demo", cluster: "projects", type: "item", radius: 13, icon: "⚡", role: "FastAPI + Docker Container", summary: "Production scaffold serving YOLOv8 object detection over FastAPI (/predict endpoint) with Docker containerization and live bounding-box output.", metrics: { degree: 2 }, tags: ["FastAPI", "Docker", "YOLOv8", "Uvicorn", "Microservice"] },
-            { id: "auto-root", label: "n8n Automation Systems", cluster: "automation", type: "domain", radius: 21, icon: "⚙️", role: "AI Workflow Automation Showcase", summary: "Engineered multi-step automated workflows with n8n, Slack, Notion, OpenAI, and Gemini — eliminating manual friction across business operations.", metrics: { degree: 7, inDegree: 1, outDegree: 6 }, tags: ["n8n", "OpenAI", "Gemini", "Slack Bots", "Notion API", "Pipelines"] },
+            { id: "auto-root", label: "n8n Automation Systems", cluster: "automation", type: "domain", radius: 21, icon: "⚙️", role: "AI Workflow Automation Showcase", summary: "Engineered multi-step automated workflows with n8n, Slack, Notion, OpenAI, and Gemini — eliminating manual friction across business operations.", metrics: { degree: 8, inDegree: 1, outDegree: 7 }, tags: ["n8n", "OpenAI", "Gemini", "Slack Bots", "Notion API", "Pipelines"] },
+            { id: "auto-social-studio", label: "JenningsOS Media Studio", cluster: "automation", type: "item", radius: 15, icon: "🌐", role: "Multi-Account Social Media Orchestrator", image: "photos/Social Media Upload Automation.webp", summary: "Full-scale n8n automation project with custom standalone dashboard. Enables users to connect Facebook & LinkedIn accounts, pick multiple target pages, and sequentially post content via unified composer.", metrics: { degree: 4 }, tags: ["n8n", "Facebook Graph API", "LinkedIn API", "Webhooks", "OAuth2", "Social Orchestrator", "Composer"] },
             { id: "auto-content", label: "AI Content Generation", cluster: "automation", type: "item", radius: 13, icon: "🤖", role: "End-to-End Content Pipeline", image: "photos/AI1.png", summary: "n8n-powered automation pipeline utilizing Gemini and OpenAI models to turn initial prompts into structured, formatted, and published articles automatically.", metrics: { degree: 2 }, tags: ["n8n", "Gemini", "OpenAI", "Automated Publishing"] },
             { id: "auto-notion", label: "Notion Automation Advisor", cluster: "automation", type: "item", radius: 13, icon: "💡", role: "Database Event Analysis", image: "photos/AI2.png", summary: "Reads Notion workspace databases, identifies repetitive manual operational bottlenecks, and automatically recommends the highest-leverage workflows to build next.", metrics: { degree: 2 }, tags: ["n8n", "Notion API", "AI Analysis", "Process Optimization"] },
             { id: "auto-slack", label: "Slack Bot Assistant", cluster: "automation", type: "item", radius: 13, icon: "💬", role: "AI Employee Onboarding Bot", image: "photos/AI3.png", summary: "Conversational Slack assistant built with n8n and LLMs that welcomes new hires, answers company policy questions, and routes requests to team leads.", metrics: { degree: 2 }, tags: ["Slack Bot", "n8n", "HR Onboarding", "Knowledge Base"] },
@@ -239,7 +240,7 @@
             { id: "qual-cloud", label: "Cloud & Infrastructure", cluster: "qualifications", type: "item", radius: 12, icon: "☁️", role: "Scalable Cloud Architecture", summary: "Hands-on experience deploying services across AWS, Google Cloud, and Azure environments with containerization and reproducible workflows.", metrics: { degree: 2 }, tags: ["AWS", "Google Cloud", "Azure", "Docker Containers"] },
             { id: "contact-root", label: "Contact & Connect", cluster: "contact", type: "domain", radius: 19, icon: "📬", role: "Get In Touch", summary: "Open to discussing full-time opportunities, high-impact AI/data consulting, virtual assistant roles, and creative software collaborations.", metrics: { degree: 6, inDegree: 1, outDegree: 5 }, tags: ["Email", "LinkedIn", "GitHub", "Resume CV"] },
             { id: "contact-email", label: "Email Lister", cluster: "contact", type: "action", radius: 12, icon: "📧", role: "listerrodriguez8@gmail.com", actionUrl: "mailto:listerrodriguez8@gmail.com", summary: "Reach out directly for freelance engagements, full-time roles, or automation inquiries. Direct inbox access.", metrics: { degree: 2 }, tags: ["listerrodriguez8@gmail.com", "Direct Email"] },
-            { id: "contact-cv", label: "View Resume / CV", cluster: "contact", type: "action", radius: 13, icon: "📄", role: "Lister Rodriguez_CV.pdf", actionUrl: "Resume/Lister Rodriguez_CV.pdf", summary: "Detailed curriculum vitae covering professional background, technical proficiencies, project milestones, and education.", metrics: { degree: 2 }, tags: ["Resume", "CV", "PDF Download"] },
+            { id: "contact-cv", label: "View Resume / CV", cluster: "contact", type: "action", radius: 13, icon: "📄", role: "Resume.pdf", actionUrl: "Resume/Resume.pdf", summary: "Detailed curriculum vitae covering professional background, technical proficiencies, project milestones, and education.", metrics: { degree: 2 }, tags: ["Resume", "CV", "PDF Download"] },
             { id: "contact-github", label: "GitHub: leo1233123", cluster: "contact", type: "action", radius: 12, icon: "🐙", role: "github.com/leo1233123", actionUrl: "https://github.com/leo1233123", summary: "Explore open-source repositories, AI experiment scaffolds, automation workflows, and code samples.", metrics: { degree: 2 }, tags: ["GitHub", "Open Source", "Code Repos"] },
             { id: "contact-linkedin", label: "LinkedIn Profile", cluster: "contact", type: "action", radius: 12, icon: "💼", role: "in/lister-rodriguez-3937b0318", actionUrl: "https://www.linkedin.com/in/lister-rodriguez-3937b0318", summary: "Connect professionally on LinkedIn for endorsements, networking, and industry discussions.", metrics: { degree: 2 }, tags: ["LinkedIn", "Professional Network"] }
           ],
@@ -267,6 +268,7 @@
             { source: "proj-root", target: "proj-content", weight: 8, type: "branch" },
             { source: "proj-root", target: "proj-data-label", weight: 7, type: "branch" },
             { source: "proj-root", target: "proj-yolo-api", weight: 8, type: "branch" },
+            { source: "auto-root", target: "auto-social-studio", weight: 9, type: "branch" },
             { source: "auto-root", target: "auto-content", weight: 8, type: "branch" },
             { source: "auto-root", target: "auto-notion", weight: 8, type: "branch" },
             { source: "auto-root", target: "auto-slack", weight: 8, type: "branch" },
@@ -284,6 +286,8 @@
             { source: "skill-fullstack", target: "proj-inventory", weight: 5, type: "cross" },
             { source: "exp-casgains", target: "proj-content", weight: 5, type: "cross" },
             { source: "exp-coremind", target: "auto-root", weight: 6, type: "cross" },
+            { source: "exp-coremind", target: "auto-social-studio", weight: 7, type: "cross" },
+            { source: "skill-fullstack", target: "auto-social-studio", weight: 6, type: "cross" },
             { source: "exp-fullstack-ai", target: "skill-fullstack", weight: 6, type: "cross" },
             { source: "exp-capstone", target: "skill-fullstack", weight: 5, type: "cross" }
           ]
@@ -303,13 +307,13 @@
 
       // Sector layout map (7 distinct directions radiating from Head Star)
       const DOMAIN_SECTOR_CONFIG = {
-        experience:     { angle: 0,                           orbitDist: 430 }, // 3 o'clock (Right)
-        skills:         { angle: (1 * Math.PI * 2 / 7),       orbitDist: 440 }, // Bottom-Right
-        projects:       { angle: (2 * Math.PI * 2 / 7),       orbitDist: 450 }, // Bottom
-        automation:     { angle: (3 * Math.PI * 2 / 7),       orbitDist: 450 }, // Bottom-Left
-        about:          { angle: (4 * Math.PI * 2 / 7),       orbitDist: 440 }, // Top-Left
-        qualifications: { angle: (5 * Math.PI * 2 / 7),       orbitDist: 430 }, // Top
-        contact:        { angle: (6 * Math.PI * 2 / 7),       orbitDist: 430 }  // Top-Right
+        experience: { angle: 0, orbitDist: 430 }, // 3 o'clock (Right)
+        skills: { angle: (1 * Math.PI * 2 / 7), orbitDist: 440 }, // Bottom-Right
+        projects: { angle: (2 * Math.PI * 2 / 7), orbitDist: 450 }, // Bottom
+        automation: { angle: (3 * Math.PI * 2 / 7), orbitDist: 450 }, // Bottom-Left
+        about: { angle: (4 * Math.PI * 2 / 7), orbitDist: 440 }, // Top-Left
+        qualifications: { angle: (5 * Math.PI * 2 / 7), orbitDist: 430 }, // Top
+        contact: { angle: (6 * Math.PI * 2 / 7), orbitDist: 430 }  // Top-Right
       };
 
       // Group children per domain cluster
@@ -1122,7 +1126,7 @@
       } else if (node.isHead) {
         openBtn.style.display = 'inline-flex';
         openBtn.textContent = '📄 Download CV';
-        openBtn.href = 'Resume/Lister Rodriguez_CV.pdf';
+        openBtn.href = 'Resume/Resume.pdf';
         openBtn.target = '_blank';
       } else {
         openBtn.style.display = 'none';

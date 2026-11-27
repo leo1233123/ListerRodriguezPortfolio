@@ -1,21 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <title>Lister Rodriguez — Operations Manager & AI Specialist</title>
-  <meta name="description" content="Portfolio of Lister Rodriguez — Operations Manager, Full-Stack AI Engineer, and Automation Specialist." />
-  
+  <meta name="description"
+    content="Portfolio of Lister Rodriguez — Operations Manager, Full-Stack AI Engineer, and Automation Specialist." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
   <link rel="stylesheet" href="style.css?v=3" />
   <link rel="stylesheet" href="constellation-graph.css?v=2" />
 </head>
+
 <body>
 
   <!-- ==============================================================================
@@ -32,7 +37,9 @@
         <a href="#projects" class="nav-item">Projects</a>
         <a href="#automation" class="nav-item">Automation</a>
         <a href="#contact" class="nav-item">Contact</a>
-        <button id="navGraphBtn" class="nav-item nav-constellation-pill" title="Toggle Obsidian Constellation Graph (Shortcut: G)" onclick="window.profileConstellation ? window.profileConstellation.toggleViewMode(true) : (window.location.hash = 'constellation')">
+        <button id="navGraphBtn" class="nav-item nav-constellation-pill"
+          title="Toggle Obsidian Constellation Graph (Shortcut: G)"
+          onclick="window.profileConstellation ? window.profileConstellation.toggleViewMode(true) : (window.location.hash = 'constellation')">
           <span>🪐</span> Constellation
         </button>
       </nav>
@@ -46,13 +53,15 @@
         </defs>
         <text class="cta-text-path">
           <textPath href="#circlePath" textLength="226" spacing="auto">
-            OPEN FOR PROJECTS • GET IN TOUCH • 
+            OPEN FOR PROJECTS • GET IN TOUCH •
           </textPath>
         </text>
       </svg>
       <div class="cta-inner-circle">
         <svg viewBox="0 0 14 15" fill="none" class="cta-arrow-icon" xmlns="http://www.w3.org/2000/svg">
-          <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/>
+          <path
+            d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+            fill="currentColor" />
         </svg>
       </div>
     </a>
@@ -72,19 +81,22 @@
             </h1>
             <p class="hero-role-badge">Operations Manager • Full-Stack AI & Automation Specialist</p>
             <p class="hero-summary">
-              I build production AI systems, optimize creator & content operations at scale, and architect reliable automation workflows. Focused on clean design, thoughtful execution, and high-impact software.
+              I build production AI systems, optimize creator & content operations at scale, and architect reliable
+              automation workflows. Focused on clean design, thoughtful execution, and high-impact software.
             </p>
             <div class="hero-quick-actions">
-              <a href="Resume/Lister Rodriguez_CV.pdf" target="_blank" class="hero-chip-btn">
+              <a href="Resume/Resume.pdf" target="_blank" class="hero-chip-btn">
                 <span>📄</span> CV
               </a>
               <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="hero-chip-btn">
                 <span>🐙</span> GitHub
               </a>
-              <a href="https://www.linkedin.com/in/lister-rodriguez-3937b0318" target="_blank" rel="noopener noreferrer" class="hero-chip-btn">
+              <a href="https://www.linkedin.com/in/lister-rodriguez-3937b0318" target="_blank" rel="noopener noreferrer"
+                class="hero-chip-btn">
                 <span>💼</span> LinkedIn
               </a>
-              <button class="hero-chip-btn highlight" onclick="window.profileConstellation ? window.profileConstellation.toggleViewMode(true) : (window.location.hash = 'constellation')">
+              <button class="hero-chip-btn highlight"
+                onclick="window.profileConstellation ? window.profileConstellation.toggleViewMode(true) : (window.location.hash = 'constellation')">
                 <span>🌌</span> Constellation Graph
               </button>
             </div>
@@ -92,7 +104,7 @@
 
           <!-- 3D Perspective Avatar Tile -->
           <div class="hero-avatar-col">
-            <div class="avatar-3d-tile" onclick="openDetailsModal()" title="Click to view details">
+            <div class="avatar-3d-tile" onclick="openPhotoPreview('photos/Mypic.jpg', 'Lister Rodriguez — Profile Portrait', 'Operations Manager • Full-Stack AI & Automation Specialist based in Malaybalay City, Philippines.')" title="Click to preview photo">
               <div class="avatar-tile-inner">
                 <div class="avatar-tile-bg"></div>
                 <img src="photos/Mypic.jpg" alt="Lister Rodriguez" class="avatar-tile-img" />
@@ -112,7 +124,8 @@
       <section id="about" class="about-editorial">
         <div class="section-header-editorial">
           <h2 class="section-title">About</h2>
-          <p class="section-desc">I craft thoughtful digital experiences and automated workflows that feel clear, fast, and genuinely useful in everyday operations.</p>
+          <p class="section-desc">I craft thoughtful digital experiences and automated workflows that feel clear, fast,
+            and genuinely useful in everyday operations.</p>
         </div>
 
         <div class="bento-grid">
@@ -136,10 +149,10 @@
           </div>
 
           <!-- Card 3: Portrait Photo Card -->
-          <div class="bento-card bento-photo-card" onclick="openDetailsModal()" title="View profile details">
+          <div class="bento-card bento-photo-card" onclick="openPhotoPreview('photos/Mypic.jpg', 'Lister Rodriguez — Formal Portrait', 'Operations Manager & AI Specialist based in Malaybalay City, Philippines. Systems thinker driven by precision, autonomous n8n workflows, and computer vision.')" title="Click to preview photo">
             <img src="photos/Mypic.jpg" alt="Lister Rodriguez" class="bento-photo-img" />
             <div class="bento-photo-overlay">
-              <span class="bento-photo-caption">Lister Rodriguez • Malaybalay, PH</span>
+              <span class="bento-photo-caption">Lister Rodriguez • Malaybalay, PH ↗</span>
             </div>
           </div>
 
@@ -150,8 +163,10 @@
             </div>
             <a class="bento-link-arrow" onclick="openDetailsModal()">
               My journey & story
-              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path>
               </svg>
             </a>
           </div>
@@ -162,7 +177,8 @@
               <div class="vinyl-badge-row">
                 <span class="vinyl-badge">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.494 17.308c-.216.354-.675.467-1.03.251-2.859-1.747-6.458-2.143-10.697-1.176-.406.093-.815-.162-.908-.568-.093-.406.162-.815.568-.908 4.636-1.06 8.599-.606 11.815 1.357.355.216.468.677.252 1.031v.013zm1.467-3.264c-.273.443-.849.584-1.292.311-3.272-2.012-8.259-2.593-12.127-1.417-.5.152-1.026-.131-1.178-.631-.152-.5.131-1.026.631-1.178 4.414-1.339 9.897-.687 13.655 1.619.443.273.584.85.311 1.296zm.127-3.411c-3.924-2.33-10.387-2.544-14.153-1.401-.602.182-1.242-.164-1.425-.766-.182-.602.164-1.242.766-1.425 4.316-1.31 11.439-1.062 15.961 1.621.542.321.72 1.022.399 1.564-.321.542-1.022.72-1.564.399l.016.008z"/>
+                    <path
+                      d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.494 17.308c-.216.354-.675.467-1.03.251-2.859-1.747-6.458-2.143-10.697-1.176-.406.093-.815-.162-.908-.568-.093-.406.162-.815.568-.908 4.636-1.06 8.599-.606 11.815 1.357.355.216.468.677.252 1.031v.013zm1.467-3.264c-.273.443-.849.584-1.292.311-3.272-2.012-8.259-2.593-12.127-1.417-.5.152-1.026-.131-1.178-.631-.152-.5.131-1.026.631-1.178 4.414-1.339 9.897-.687 13.655 1.619.443.273.584.85.311 1.296zm.127-3.411c-3.924-2.33-10.387-2.544-14.153-1.401-.602.182-1.242-.164-1.425-.766-.182-.602.164-1.242.766-1.425 4.316-1.31 11.439-1.062 15.961 1.621.542.321.72 1.022.399 1.564-.321.542-1.022.72-1.564.399l.016.008z" />
                   </svg>
                   Tech Obsession
                 </span>
@@ -170,11 +186,13 @@
               <h4 class="vinyl-title">YOLOv8 & Autonomous Agents</h4>
               <p class="vinyl-artist">Computer Vision · n8n Pipelines</p>
             </div>
-            
+
             <a href="#projects" class="bento-link-arrow" style="color: #1DB954; font-size: 10px;">
               View Systems
-              <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
+              <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path>
               </svg>
             </a>
 
@@ -196,16 +214,21 @@
             <div class="bento-amber-head">
               <h3>Building scalable AI & web applications</h3>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"></path>
+                <path
+                  d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18">
+                </path>
                 <path d="m2.3 2.3 7.286 7.286"></path>
                 <circle cx="11" cy="11" r="2"></circle>
               </svg>
             </div>
-            <p class="bento-amber-desc">I work across Python, YOLOv8, n8n, React, and Laravel to deploy robust, production-grade solutions.</p>
+            <p class="bento-amber-desc">I work across Python, YOLOv8, n8n, React, and Laravel to deploy robust,
+              production-grade solutions.</p>
             <a href="#projects" class="bento-link-arrow">
               Explore projects
-              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.5">
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path>
               </svg>
             </a>
           </div>
@@ -214,7 +237,8 @@
           <div class="bento-card bento-tools">
             <div class="bento-tools-head">
               <h3>Constantly Learning & Automating</h3>
-              <p>Outside of operations, I architect agentic workflows, train computer vision models, and sharpen full-stack architecture.</p>
+              <p>Outside of operations, I architect agentic workflows, train computer vision models, and sharpen
+                full-stack architecture.</p>
             </div>
 
             <div class="tools-dock-row">
@@ -223,32 +247,59 @@
                 <!-- Python -->
                 <div class="tools-dock-item">
                   <span class="tools-dock-tooltip">Python</span>
-                  <svg viewBox="0 0 24 24"><path d="M12 2c-3.1 0-5 1.8-5 4v2h5v1H6c-2.2 0-4 1.8-4 4s1.8 4 4 4h1v-2c0-1.7 1.3-3 3-3h5v-1H9V6c0-1.1.9-2 2-2h3V2h-2zm-1.5 2a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6zM12 22c3.1 0 5-1.8 5-4v-2h-5v-1h6c2.2 0 4-1.8 4-4s-1.8-4-4-4h-1v2c0 1.7-1.3 3-3 3h-5v1h6v4c0 1.1-.9 2-2 2h-3v2h2zm1.5-2a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6z" fill="#38bdf8"/></svg>
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2c-3.1 0-5 1.8-5 4v2h5v1H6c-2.2 0-4 1.8-4 4s1.8 4 4 4h1v-2c0-1.7 1.3-3 3-3h5v-1H9V6c0-1.1.9-2 2-2h3V2h-2zm-1.5 2a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6zM12 22c3.1 0 5-1.8 5-4v-2h-5v-1h6c2.2 0 4-1.8 4-4s-1.8-4-4-4h-1v2c0 1.7-1.3 3-3 3h-5v1h6v4c0 1.1-.9 2-2 2h-3v2h2zm1.5-2a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6z"
+                      fill="#38bdf8" />
+                  </svg>
                 </div>
                 <!-- YOLOv8 -->
                 <div class="tools-dock-item">
                   <span class="tools-dock-tooltip">YOLOv8</span>
-                  <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#34d399" stroke-width="2" fill="none"/></svg>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#34d399" stroke-width="2"
+                      fill="none" />
+                  </svg>
                 </div>
                 <!-- n8n -->
                 <div class="tools-dock-item">
                   <span class="tools-dock-tooltip">n8n Automation</span>
-                  <svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="3" fill="#fb923c"/><circle cx="18" cy="7" r="3" fill="#f43f5e"/><circle cx="18" cy="17" r="3" fill="#fbbf24"/><path d="M9 12h6M15 9l-6 3 6 3" stroke="#ffffff" stroke-width="1.5"/></svg>
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="6" cy="12" r="3" fill="#fb923c" />
+                    <circle cx="18" cy="7" r="3" fill="#f43f5e" />
+                    <circle cx="18" cy="17" r="3" fill="#fbbf24" />
+                    <path d="M9 12h6M15 9l-6 3 6 3" stroke="#ffffff" stroke-width="1.5" />
+                  </svg>
                 </div>
                 <!-- React -->
                 <div class="tools-dock-item">
                   <span class="tools-dock-tooltip">React.js</span>
-                  <svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="4" ry="10" stroke="#00f0ff" stroke-width="1.5" fill="none" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="4" ry="10" stroke="#00f0ff" stroke-width="1.5" fill="none" transform="rotate(90 12 12)"/><ellipse cx="12" cy="12" rx="4" ry="10" stroke="#00f0ff" stroke-width="1.5" fill="none" transform="rotate(150 12 12)"/><circle cx="12" cy="12" r="2" fill="#00f0ff"/></svg>
+                  <svg viewBox="0 0 24 24">
+                    <ellipse cx="12" cy="12" rx="4" ry="10" stroke="#00f0ff" stroke-width="1.5" fill="none"
+                      transform="rotate(30 12 12)" />
+                    <ellipse cx="12" cy="12" rx="4" ry="10" stroke="#00f0ff" stroke-width="1.5" fill="none"
+                      transform="rotate(90 12 12)" />
+                    <ellipse cx="12" cy="12" rx="4" ry="10" stroke="#00f0ff" stroke-width="1.5" fill="none"
+                      transform="rotate(150 12 12)" />
+                    <circle cx="12" cy="12" r="2" fill="#00f0ff" />
+                  </svg>
                 </div>
                 <!-- Docker -->
                 <div class="tools-dock-item">
                   <span class="tools-dock-tooltip">Docker</span>
-                  <svg viewBox="0 0 24 24"><path d="M3 13h18c-.5 4-4 7-9 7s-8.5-3-9-7zm2-2h3V8H5v3zm4 0h3V8H9v3zm4 0h3V8h-3v3zm-4-4h3V4H9v3zm4 0h3V4h-3v3z" fill="#38bdf8"/></svg>
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M3 13h18c-.5 4-4 7-9 7s-8.5-3-9-7zm2-2h3V8H5v3zm4 0h3V8H9v3zm4 0h3V8h-3v3zm-4-4h3V4H9v3zm4 0h3V4h-3v3z"
+                      fill="#38bdf8" />
+                  </svg>
                 </div>
                 <!-- Claude -->
                 <div class="tools-dock-item">
                   <span class="tools-dock-tooltip">Claude / LLMs</span>
-                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#d97757"/><path d="M8 12l3 3 5-6" stroke="#ffffff" stroke-width="2" fill="none"/></svg>
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" fill="#d97757" />
+                    <path d="M8 12l3 3 5-6" stroke="#ffffff" stroke-width="2" fill="none" />
+                  </svg>
                 </div>
               </div>
             </div>
@@ -267,7 +318,8 @@
         <div class="section-header-editorial">
           <h2 class="section-title">Track Record & Clients</h2>
           <p class="section-desc">
-            Over 4+ years of cross-functional delivery across YouTube creator networks (<strong>10M+ aggregate views</strong>), AI workflow automation, and enterprise system development.
+            Over 4+ years of cross-functional delivery across YouTube creator networks (<strong>10M+ aggregate
+              views</strong>), AI workflow automation, and enterprise system development.
           </p>
         </div>
 
@@ -327,7 +379,8 @@
       <section id="experience" class="experience-editorial">
         <div class="section-header-editorial">
           <h2 class="section-title">Work Experience</h2>
-          <p class="section-desc">Hands-on leadership across operations, automation engineering, software QA, and full-stack systems.</p>
+          <p class="section-desc">Hands-on leadership across operations, automation engineering, software QA, and
+            full-stack systems.</p>
         </div>
 
         <div class="experience-timeline">
@@ -344,11 +397,16 @@
               </div>
             </div>
             <ul class="exp-bullets">
-              <li class="exp-bullet">Led and optimized multi-channel YouTube production and publishing workflows from ideation to final release.</li>
-              <li class="exp-bullet">Coordinated cross-functional teams of video editors, scriptwriters, and Virtual Assistants (VAs), enforcing production schedules and priority task distribution.</li>
-              <li class="exp-bullet">Enforced rigorous content QA standards across metadata, thumbnails, descriptions, CTAs, and disclaimers.</li>
-              <li class="exp-bullet">Managed recruitment, talent assessments, onboarding, and SOP workflow training for creators and editors.</li>
-              <li class="exp-bullet">Built AI-assisted content production workflows using ChatGPT, OpenAI models, and Claude to speed up asset creation.</li>
+              <li class="exp-bullet">Led and optimized multi-channel YouTube production and publishing workflows from
+                ideation to final release.</li>
+              <li class="exp-bullet">Coordinated cross-functional teams of video editors, scriptwriters, and Virtual
+                Assistants (VAs), enforcing production schedules and priority task distribution.</li>
+              <li class="exp-bullet">Enforced rigorous content QA standards across metadata, thumbnails, descriptions,
+                CTAs, and disclaimers.</li>
+              <li class="exp-bullet">Managed recruitment, talent assessments, onboarding, and SOP workflow training for
+                creators and editors.</li>
+              <li class="exp-bullet">Built AI-assisted content production workflows using ChatGPT, OpenAI models, and
+                Claude to speed up asset creation.</li>
             </ul>
             <div class="exp-tags-row">
               <span class="exp-tech-tag">YouTube Studio</span>
@@ -373,11 +431,16 @@
               </div>
             </div>
             <ul class="exp-bullets">
-              <li class="exp-bullet">Engineered, tested, and shipped responsive web applications using the MERN stack (MongoDB, Express, React, Node.js) with strict TypeScript typing.</li>
-              <li class="exp-bullet">Architected complex low-code and no-code automation pipelines in n8n connecting diverse SaaS platforms, databases, and LLM APIs.</li>
-              <li class="exp-bullet">Implemented reliable webhook listeners, RESTful endpoints, and custom event handlers for asynchronous system communication.</li>
-              <li class="exp-bullet">Built custom AI agentic integrations connecting OpenAI, Anthropic Claude, and vector search to business workflows.</li>
-              <li class="exp-bullet">Optimized database queries, indexes, and schema designs in MongoDB for high throughput and low-latency response times.</li>
+              <li class="exp-bullet">Engineered, tested, and shipped responsive web applications using the MERN stack
+                (MongoDB, Express, React, Node.js) with strict TypeScript typing.</li>
+              <li class="exp-bullet">Architected complex low-code and no-code automation pipelines in n8n connecting
+                diverse SaaS platforms, databases, and LLM APIs.</li>
+              <li class="exp-bullet">Implemented reliable webhook listeners, RESTful endpoints, and custom event
+                handlers for asynchronous system communication.</li>
+              <li class="exp-bullet">Built custom AI agentic integrations connecting OpenAI, Anthropic Claude, and
+                vector search to business workflows.</li>
+              <li class="exp-bullet">Optimized database queries, indexes, and schema designs in MongoDB for high
+                throughput and low-latency response times.</li>
             </ul>
             <div class="exp-tags-row">
               <span class="exp-tech-tag">MERN</span>
@@ -404,11 +467,16 @@
               </div>
             </div>
             <ul class="exp-bullets">
-              <li class="exp-bullet">Architected, tested, and deployed 10+ production-grade automation workflows in n8n connecting APIs, webhooks, LLMs, and databases.</li>
-              <li class="exp-bullet">Integrated business systems including OpenAI (GPT), Slack, Google Sheets, Asana, Notion, Close CRM, and MongoDB.</li>
-              <li class="exp-bullet">Designed and deployed an end-to-end automated employee onboarding Slack bot with interactive quizzes and SOP delivery.</li>
-              <li class="exp-bullet">Diagnosed and resolved complex production workflow edge cases (e.g., recursive Slack trigger loops, malformed webhook expressions).</li>
-              <li class="exp-bullet">Used Claude Code, OpenAI Codex, and GitHub Copilot to accelerate automated tooling and documentation.</li>
+              <li class="exp-bullet">Architected, tested, and deployed 10+ production-grade automation workflows in n8n
+                connecting APIs, webhooks, LLMs, and databases.</li>
+              <li class="exp-bullet">Integrated business systems including OpenAI (GPT), Slack, Google Sheets, Asana,
+                Notion, Close CRM, and MongoDB.</li>
+              <li class="exp-bullet">Designed and deployed an end-to-end automated employee onboarding Slack bot with
+                interactive quizzes and SOP delivery.</li>
+              <li class="exp-bullet">Diagnosed and resolved complex production workflow edge cases (e.g., recursive
+                Slack trigger loops, malformed webhook expressions).</li>
+              <li class="exp-bullet">Used Claude Code, OpenAI Codex, and GitHub Copilot to accelerate automated tooling
+                and documentation.</li>
             </ul>
             <div class="exp-tags-row">
               <span class="exp-tech-tag">n8n</span>
@@ -434,10 +502,12 @@
               </div>
             </div>
             <ul class="exp-bullets">
-              <li class="exp-bullet">Conducted API testing, system validation, and comprehensive manual and exploratory QA across web applications (e.g., VISTA Dashboard).</li>
+              <li class="exp-bullet">Conducted API testing, system validation, and comprehensive manual and exploratory
+                QA across web applications (e.g., VISTA Dashboard).</li>
               <li class="exp-bullet">Authored detailed bug reports, test plans, and QA documentation.</li>
               <li class="exp-bullet">Built automated end-to-end and integration test suites using pytest-bdd.</li>
-              <li class="exp-bullet">Graduated as one of the top interns in the cohort, ensuring high system reliability and zero-downtime production readiness.</li>
+              <li class="exp-bullet">Graduated as one of the top interns in the cohort, ensuring high system reliability
+                and zero-downtime production readiness.</li>
             </ul>
             <div class="exp-tags-row">
               <span class="exp-tech-tag">Pytest-BDD</span>
@@ -461,8 +531,10 @@
               </div>
             </div>
             <ul class="exp-bullets">
-              <li class="exp-bullet">Took complete technical ownership of the architecture, frontend, backend API, database design, deployment, and public defense for a published, production-grade capstone system.</li>
-              <li class="exp-bullet">Applied full-stack JavaScript/web technologies and database management across real-world academic and production implementations.</li>
+              <li class="exp-bullet">Took complete technical ownership of the architecture, frontend, backend API,
+                database design, deployment, and public defense for a published, production-grade capstone system.</li>
+              <li class="exp-bullet">Applied full-stack JavaScript/web technologies and database management across
+                real-world academic and production implementations.</li>
             </ul>
             <div class="exp-tags-row">
               <span class="exp-tech-tag">Full-Stack Web</span>
@@ -488,31 +560,33 @@
         </div>
 
         <div class="projects-editorial-list">
-          <!-- Project 1 -->
-          <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="project-row">
+          <!-- Project 1: Coffee Sorter -->
+          <div class="project-row" onclick="openProjectPreview('coffee-sorter')" style="cursor: pointer;" title="Click to inspect project preview & architecture">
             <div class="project-thumb-box">
               <img src="photos/project_coffee_sorter.jpg" alt="AI Coffee Bean Sorting System" class="project-thumb-img" loading="lazy" />
             </div>
             <div class="project-info-col">
               <div>
                 <h3 class="project-title">AI Coffee Bean Sorting System</h3>
-                <p class="project-tagline">Computer Vision & MLOps</p>
+                <p class="project-tagline">Computer Vision & MLOps • YOLOv8</p>
               </div>
               <p class="project-summary">
                 Computer vision-based quality sorting system using YOLOv8 and TensorFlow to detect defects and classify coffee beans with high accuracy.
               </p>
               <div class="project-meta-row">
                 <div class="project-favicon">☕</div>
-                <span>github.com/leo1233123/coffee-sorter</span>
-                <svg class="project-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
-                </svg>
+                <a href="https://github.com/leo1233123/coffee-sorter" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;" onclick="event.stopPropagation()">
+                  <span>github.com/leo1233123/coffee-sorter</span>
+                </a>
+                <span style="margin-left: auto; font-size: 11px; color: var(--accent-green); display: flex; align-items: center; gap: 4px;">
+                  Preview Image <svg class="project-arrow-icon" style="opacity: 1;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </span>
               </div>
             </div>
-          </a>
+          </div>
 
-          <!-- Project 2 -->
-          <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="project-row">
+          <!-- Project 2: Inventory System -->
+          <div class="project-row" onclick="openProjectPreview('inventory-portal')" style="cursor: pointer;" title="Click to inspect project preview">
             <div class="project-thumb-box">
               <img src="photos/project_inventory_system.jpg" alt="Reservation & Inventory System Dashboard" class="project-thumb-img" loading="lazy" />
             </div>
@@ -526,16 +600,41 @@
               </p>
               <div class="project-meta-row">
                 <div class="project-favicon">📦</div>
-                <span>github.com/leo1233123/inventory-portal</span>
-                <svg class="project-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
-                </svg>
+                <a href="https://github.com/leo1233123/inventory-portal" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;" onclick="event.stopPropagation()">
+                  <span>github.com/leo1233123/inventory-portal</span>
+                </a>
+                <span style="margin-left: auto; font-size: 11px; color: var(--accent-green); display: flex; align-items: center; gap: 4px;">
+                  Preview Image <svg class="project-arrow-icon" style="opacity: 1;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </span>
               </div>
             </div>
-          </a>
+          </div>
 
-          <!-- Project 3 -->
-          <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="project-row">
+          <!-- Project 3: Social Media Upload Automation -->
+          <div class="project-row" onclick="openProjectPreview('jennings-studio')" style="cursor: pointer;" title="Click to inspect Studio Dashboard & Architecture">
+            <div class="project-thumb-box">
+              <img src="photos/Dashboard.webp" alt="JenningsOS Standalone Media Studio & Social Orchestrator" class="project-thumb-img" loading="lazy" />
+            </div>
+            <div class="project-info-col">
+              <div>
+                <h3 class="project-title">JenningsOS Standalone Media Studio</h3>
+                <p class="project-tagline">n8n Automation · Multi-Account Social Orchestrator</p>
+              </div>
+              <p class="project-summary">
+                Autonomous social media distribution hub connecting Facebook and LinkedIn accounts. Allows granular multi-page selection and sequential single-click uploads through an integrated composer.
+              </p>
+              <div class="project-meta-row">
+                <div class="project-favicon">⚡</div>
+                <span>n8n / Graph API / Webhooks</span>
+                <span style="margin-left: auto; font-size: 11px; color: var(--accent-green); display: flex; align-items: center; gap: 4px;">
+                  Preview Studio & n8n Engine <svg class="project-arrow-icon" style="opacity: 1;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Video Editing Pipeline -->
+          <div class="project-row" onclick="openProjectPreview('video-pipeline')" style="cursor: pointer;" title="Click to inspect project preview">
             <div class="project-thumb-box">
               <img src="photos/project_video_production.jpg" alt="Video Editing & AI Content Production" class="project-thumb-img" loading="lazy" />
             </div>
@@ -549,16 +648,18 @@
               </p>
               <div class="project-meta-row">
                 <div class="project-favicon">🎬</div>
-                <span>casgains.com/creators</span>
-                <svg class="project-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
-                </svg>
+                <a href="https://casgains.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;" onclick="event.stopPropagation()">
+                  <span>casgains.com/creators</span>
+                </a>
+                <span style="margin-left: auto; font-size: 11px; color: var(--accent-green); display: flex; align-items: center; gap: 4px;">
+                  Preview Image <svg class="project-arrow-icon" style="opacity: 1;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </span>
               </div>
             </div>
-          </a>
+          </div>
 
-          <!-- Project 4 -->
-          <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="project-row">
+          <!-- Project 5: AI Data Labeling & Review QA -->
+          <div class="project-row" onclick="openProjectPreview('data-annotation')" style="cursor: pointer;" title="Click to inspect project preview">
             <div class="project-thumb-box">
               <img src="photos/project_data_annotation.jpg" alt="AI Data Labeling & Review QA" class="project-thumb-img" loading="lazy" />
             </div>
@@ -572,13 +673,15 @@
               </p>
               <div class="project-meta-row">
                 <div class="project-favicon">🏷️</div>
-                <span>github.com/leo1233123/cv-dataset-qa</span>
-                <svg class="project-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
-                </svg>
+                <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;" onclick="event.stopPropagation()">
+                  <span>github.com/leo1233123/cv-dataset-qa</span>
+                </a>
+                <span style="margin-left: auto; font-size: 11px; color: var(--accent-green); display: flex; align-items: center; gap: 4px;">
+                  Preview Image <svg class="project-arrow-icon" style="opacity: 1;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </span>
               </div>
             </div>
-          </a>
+          </div>
         </div>
       </section>
 
@@ -594,14 +697,49 @@
     <section id="automation" class="wide-container">
       <div class="section-header-editorial" style="max-width: 610px; margin-left: auto; margin-right: auto;">
         <h2 class="section-title">Automation Showcase</h2>
-        <p class="section-desc">Production n8n workflow automations — interactive 3D visual deck. Hover any card to inspect or click to enlarge diagram.</p>
+        <p class="section-desc">Production n8n workflow automations — interactive 3D visual deck. Hover any card to
+          inspect or click to enlarge diagram.</p>
       </div>
 
       <div class="fanned-deck-wrapper">
         <!-- Desktop 3D Fanned Deck -->
         <div class="fanned-cards-stage" id="fannedStage">
-          <!-- Card Left -->
-          <div class="fanned-card fanned-card-left" onclick="openAutoLb(0)">
+          <!-- Card Left: Dashboard UI -->
+          <div class="fanned-card fanned-card-left" onclick="openProjectPreview('jennings-studio', 0)">
+            <div class="fanned-thumb-wrap">
+              <img src="photos/Dashboard.webp" alt="JenningsOS Standalone Media Studio Dashboard" class="fanned-img" />
+            </div>
+            <div class="fanned-content">
+              <div>
+                <div class="fanned-badge-row">
+                  <span class="fanned-pill">n8n · Standalone Dashboard</span>
+                  <span style="font-size: 10px; color: #6b7280;">Flagship 01</span>
+                </div>
+                <h4 class="fanned-title">JenningsOS Media Studio</h4>
+                <p class="fanned-desc">Autonomous multi-account social dashboard. Connects Facebook & LinkedIn accounts with multi-page selection & Composer.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Center: n8n Engine Blueprint -->
+          <div class="fanned-card fanned-card-center" onclick="openProjectPreview('jennings-studio', 1)">
+            <div class="fanned-thumb-wrap">
+              <img src="photos/Social Media Upload Automation.webp" alt="Social Media Upload Automation Architecture" class="fanned-img" />
+            </div>
+            <div class="fanned-content">
+              <div>
+                <div class="fanned-badge-row">
+                  <span class="fanned-pill">n8n · Production Engine</span>
+                  <span style="font-size: 10px; color: #6b7280;">Engine 02</span>
+                </div>
+                <h4 class="fanned-title">Social Upload Automation</h4>
+                <p class="fanned-desc">Complex n8n workflow orchestrating OAuth2 tokens, page pickers, webhooks, and sequential multi-page API publishing.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Right: AI Content Generation -->
+          <div class="fanned-card fanned-card-right" onclick="openProjectPreview('auto-content')">
             <div class="fanned-thumb-wrap">
               <img src="photos/AI1.png" alt="AI Content Generation" class="fanned-img" />
             </div>
@@ -609,44 +747,10 @@
               <div>
                 <div class="fanned-badge-row">
                   <span class="fanned-pill">n8n · AI Workflow</span>
-                  <span style="font-size: 10px; color: #6b7280;">Pipeline 01</span>
+                  <span style="font-size: 10px; color: #6b7280;">Pipeline 03</span>
                 </div>
                 <h4 class="fanned-title">AI Content Generation</h4>
                 <p class="fanned-desc">End-to-end multi-LLM automation using Gemini & OpenAI for prompt ingestion, asset synthesis, and published social scheduling.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card Center -->
-          <div class="fanned-card fanned-card-center" onclick="openAutoLb(1)">
-            <div class="fanned-thumb-wrap">
-              <img src="photos/AI2.png" alt="Notion Automation Advisor" class="fanned-img" />
-            </div>
-            <div class="fanned-content">
-              <div>
-                <div class="fanned-badge-row">
-                  <span class="fanned-pill">n8n · Notion AI</span>
-                  <span style="font-size: 10px; color: #6b7280;">Pipeline 02</span>
-                </div>
-                <h4 class="fanned-title">Notion Automation Advisor</h4>
-                <p class="fanned-desc">Parses company workspace events, detects repetitive manual bottlenecks, and proposes automated architectural fixes.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card Right -->
-          <div class="fanned-card fanned-card-right" onclick="openAutoLb(2)">
-            <div class="fanned-thumb-wrap">
-              <img src="photos/AI3.png" alt="Slack Bot Assistant" class="fanned-img" />
-            </div>
-            <div class="fanned-content">
-              <div>
-                <div class="fanned-badge-row">
-                  <span class="fanned-pill">n8n · Slack Bot</span>
-                  <span style="font-size: 10px; color: #6b7280;">Pipeline 03</span>
-                </div>
-                <h4 class="fanned-title">Slack Bot Assistant</h4>
-                <p class="fanned-desc">Interactive employee onboarding with real-time quiz validation, SOP distribution, and internal ticket routing.</p>
               </div>
             </div>
           </div>
@@ -654,26 +758,42 @@
 
         <!-- Mobile Deck List -->
         <div class="mobile-deck-list">
-          <div class="mobile-card-row" onclick="openAutoLb(0)">
+          <div class="mobile-card-row" onclick="openProjectPreview('jennings-studio', 0)">
+            <img src="photos/Dashboard.webp" alt="JenningsOS Media Studio" class="mobile-card-thumb" />
+            <div>
+              <span class="fanned-pill">n8n · Flagship 01</span>
+              <h4 class="fanned-title" style="margin-top: 4px;">JenningsOS Media Studio</h4>
+              <p class="fanned-desc">Multi-account Facebook & LinkedIn social dashboard.</p>
+            </div>
+          </div>
+          <div class="mobile-card-row" onclick="openProjectPreview('jennings-studio', 1)">
+            <img src="photos/Social Media Upload Automation.webp" alt="Social Media Upload Automation" class="mobile-card-thumb" />
+            <div>
+              <span class="fanned-pill">n8n · Engine 02</span>
+              <h4 class="fanned-title" style="margin-top: 4px;">Social Upload Automation</h4>
+              <p class="fanned-desc">n8n OAuth2 & sequential multi-page API upload engine.</p>
+            </div>
+          </div>
+          <div class="mobile-card-row" onclick="openAutoLb(2)">
             <img src="photos/AI1.png" alt="AI Content Generation" class="mobile-card-thumb" />
             <div>
-              <span class="fanned-pill">n8n · Pipeline 01</span>
+              <span class="fanned-pill">n8n · Pipeline 03</span>
               <h4 class="fanned-title" style="margin-top: 4px;">AI Content Generation</h4>
               <p class="fanned-desc">End-to-end multi-LLM asset creation.</p>
             </div>
           </div>
-          <div class="mobile-card-row" onclick="openAutoLb(1)">
+          <div class="mobile-card-row" onclick="openAutoLb(3)">
             <img src="photos/AI2.png" alt="Notion Automation Advisor" class="mobile-card-thumb" />
             <div>
-              <span class="fanned-pill">n8n · Pipeline 02</span>
+              <span class="fanned-pill">n8n · Pipeline 04</span>
               <h4 class="fanned-title" style="margin-top: 4px;">Notion Automation Advisor</h4>
               <p class="fanned-desc">Workspace telemetry and workflow suggestions.</p>
             </div>
           </div>
-          <div class="mobile-card-row" onclick="openAutoLb(2)">
+          <div class="mobile-card-row" onclick="openAutoLb(4)">
             <img src="photos/AI3.png" alt="Slack Bot Assistant" class="mobile-card-thumb" />
             <div>
-              <span class="fanned-pill">n8n · Pipeline 03</span>
+              <span class="fanned-pill">n8n · Pipeline 05</span>
               <h4 class="fanned-title" style="margin-top: 4px;">Slack Bot Assistant</h4>
               <p class="fanned-desc">Employee onboarding & automated quizzes.</p>
             </div>
@@ -682,8 +802,8 @@
 
         <!-- Deck Selector Buttons -->
         <div class="deck-switcher-row">
-          <button class="deck-switch-btn active" onclick="switchDeck(0)">Workflows 01 – 03</button>
-          <button class="deck-switch-btn" onclick="switchDeck(1)">Workflows 04 – 05</button>
+          <button class="deck-switch-btn active" onclick="switchDeck(0)">Social Studio & Media Pipelines</button>
+          <button class="deck-switch-btn" onclick="switchDeck(1)">Workspace & Enterprise Automations</button>
         </div>
       </div>
     </section>
@@ -698,10 +818,12 @@
     <section class="editorial-container">
       <div class="editorial-quote-box">
         <svg class="quote-svg-mark" viewBox="0 0 512 512">
-          <path d="M464 256h-80v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8c-88.4 0-160 71.6-160 160v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48zm-288 0H96v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8C71.6 32 0 103.6 0 192v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48z"/>
+          <path
+            d="M464 256h-80v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8c-88.4 0-160 71.6-160 160v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48zm-288 0H96v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8C71.6 32 0 103.6 0 192v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48z" />
         </svg>
         <blockquote class="quote-text">
-          "Any sufficiently advanced technology is indistinguishable from magic — but reliable operations and robust automation make it look effortless."
+          "Any sufficiently advanced technology is indistinguishable from magic — but reliable operations and robust
+          automation make it look effortless."
         </blockquote>
       </div>
     </section>
@@ -716,20 +838,25 @@
     <section id="contact" class="editorial-container" style="padding-bottom: 2rem;">
       <div class="section-header-editorial">
         <h2 class="section-title">Let's Connect</h2>
-        <p class="section-desc">I'm always open to discussing new engineering projects, workflow automation challenges, or opportunities to lead operations.</p>
+        <p class="section-desc">I'm always open to discussing new engineering projects, workflow automation challenges,
+          or opportunities to lead operations.</p>
       </div>
 
       <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem;">
-        <a href="mailto:listerrodriguez8@gmail.com" class="hero-chip-btn highlight" style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
+        <a href="mailto:listerrodriguez8@gmail.com" class="hero-chip-btn highlight"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
           <span>📧</span> Send Direct Email
         </a>
-        <a href="Resume/Lister Rodriguez_CV.pdf" target="_blank" class="hero-chip-btn" style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
+        <a href="Resume/Resume.pdf" target="_blank" class="hero-chip-btn"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
           <span>📄</span> Download CV
         </a>
-        <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="hero-chip-btn" style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
+        <a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="hero-chip-btn"
+          style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
           <span>🐙</span> GitHub
         </a>
-        <a href="https://www.linkedin.com/in/lister-rodriguez-3937b0318" target="_blank" rel="noopener noreferrer" class="hero-chip-btn" style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
+        <a href="https://www.linkedin.com/in/lister-rodriguez-3937b0318" target="_blank" rel="noopener noreferrer"
+          class="hero-chip-btn" style="padding: 0.6rem 1.25rem; font-size: 0.9rem;">
           <span>💼</span> LinkedIn
         </a>
       </div>
@@ -749,8 +876,10 @@
           <h4 class="footer-col-title">About</h4>
           <ul class="footer-link-list">
             <li><a href="#about" class="footer-link">About Lister</a></li>
-            <li><a href="#home" onclick="window.profileConstellation ? window.profileConstellation.toggleViewMode(true) : null" class="footer-link" style="color: var(--accent-green);">🪐 Constellation</a></li>
-            <li><a href="Resume/Lister Rodriguez_CV.pdf" target="_blank" class="footer-link">Resume / CV</a></li>
+            <li><a href="#home"
+                onclick="window.profileConstellation ? window.profileConstellation.toggleViewMode(true) : null"
+                class="footer-link" style="color: var(--accent-green);">🪐 Constellation</a></li>
+            <li><a href="Resume/Resume.pdf" target="_blank" class="footer-link">Resume / CV</a></li>
             <li><a href="#experience" class="footer-link">Track Record</a></li>
           </ul>
         </div>
@@ -781,10 +910,13 @@
         <div>
           <h4 class="footer-col-title">Socials</h4>
           <ul class="footer-link-list">
-            <li><a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/lister-rodriguez-3937b0318" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+            <li><a href="https://github.com/leo1233123" target="_blank" rel="noopener noreferrer"
+                class="footer-link">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/lister-rodriguez-3937b0318" target="_blank"
+                rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
             <li><a href="mailto:listerrodriguez8@gmail.com" class="footer-link">Email</a></li>
-            <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="footer-link">Discord</a></li>
+            <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="footer-link">Discord</a>
+            </li>
           </ul>
         </div>
       </div>
@@ -798,28 +930,92 @@
       </div>
     </footer>
 
-    <!-- AUTOMATION LIGHTBOX -->
-    <div class="auto-lightbox" id="autoLightbox" onclick="if(event.target === this) closeAutoLb()">
-      <div class="auto-lb-inner">
-        <button class="auto-lb-close" onclick="closeAutoLb()" aria-label="Close Lightbox">&times;</button>
-        <img src="" alt="" class="auto-lb-img" id="autoLbImg">
-        <p class="auto-lb-caption" id="autoLbCaption"></p>
+    <!-- UNIVERSAL PROJECT & AUTOMATION PREVIEW MODAL -->
+    <div class="preview-modal-backdrop auto-lightbox" id="projectPreviewModal" onclick="if(event.target === this) closeProjectPreview()" aria-hidden="true">
+      <div class="preview-modal-dialog auto-lb-inner" role="dialog" aria-modal="true" aria-labelledby="previewModalTitle">
+        
+        <!-- Header with Back Button and Close Controls -->
+        <div class="preview-modal-header">
+          <div class="preview-header-left">
+            <button class="preview-back-btn" onclick="closeProjectPreview()" aria-label="Back to Portfolio" title="Back to Portfolio">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              <span>Back</span>
+            </button>
+            <div class="preview-header-text">
+              <h3 class="preview-modal-title" id="previewModalTitle">Photo Preview</h3>
+              <span class="preview-modal-tag" id="previewModalTag">Category · Tech Stack</span>
+            </div>
+          </div>
+          <div class="preview-header-right">
+            <button class="preview-esc-badge" onclick="closeProjectPreview()" title="Click or press ESC to go back">
+              <span>ESC</span>
+              <span style="font-size: 13px;">✕</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Multi-view Tabs Row (Displayed when project has multiple perspectives) -->
+        <div class="preview-tabs-row" id="previewTabsRow" style="display: none;"></div>
+
+        <!-- Image Canvas Viewport -->
+        <div class="preview-modal-canvas">
+          <img src="" alt="" class="preview-modal-img auto-lb-img" id="previewModalImg" />
+        </div>
+
+        <!-- Footer -->
+        <div class="preview-modal-footer">
+          <p class="preview-modal-desc auto-lb-caption" id="previewModalDesc">Project details and technical description.</p>
+          <div class="preview-modal-actions">
+            <div class="preview-actions-left">
+              <button class="preview-action-btn preview-action-back" onclick="closeProjectPreview()" title="Return to portfolio">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                <span>Back to Portfolio</span>
+              </button>
+            </div>
+            <div class="preview-actions-right">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="preview-action-btn preview-action-primary" id="previewModalLink">
+                <span>↗</span> View Details
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="preview-action-btn preview-action-secondary" id="previewModalFullImg">
+                <span>🔍</span> Open Original Photo
+              </a>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
 
     <!-- DETAILS MODAL -->
     <div class="details-modal" id="detailsModal" onclick="if(event.target === this) closeDetailsModal()">
       <div class="modal-dialog">
-        <button class="modal-close-btn" onclick="closeDetailsModal()">&times;</button>
+        <div class="modal-top-bar">
+          <button class="modal-back-btn" onclick="closeDetailsModal()" title="Back to Portfolio">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Back</span>
+          </button>
+          <button class="modal-close-btn" onclick="closeDetailsModal()" aria-label="Close">&times;</button>
+        </div>
         <div class="modal-head-row">
-          <img src="photos/Mypic.jpg" alt="Lister Rodriguez" class="modal-avatar-lg" />
+          <img src="photos/Mypic.jpg" alt="Lister Rodriguez" class="modal-avatar-lg" onclick="closeDetailsModal(); openPhotoPreview('photos/Mypic.jpg', 'Lister Rodriguez — Formal Portrait', 'Operations Manager & AI Specialist · Malaybalay, PH');" style="cursor: pointer;" title="Click to view full photo" />
           <div>
             <h2 style="font-size: 1.4rem; font-weight: 700; color: #ffffff;">Lister Rodriguez</h2>
             <p style="font-size: 0.88rem; color: var(--accent-green);">Operations Manager • Full-Stack AI Engineer</p>
           </div>
         </div>
         <p class="modal-bio">
-          Detail-oriented technologist with deep experience leading creator operations, orchestrating n8n and Python automations, and training computer vision models (YOLOv8). Passionate about turning complex systems into elegant, high-leverage workflows.
+          Detail-oriented technologist with deep experience leading creator operations, orchestrating n8n and Python
+          automations, and training computer vision models (YOLOv8). Passionate about turning complex systems into
+          elegant, high-leverage workflows.
         </p>
         <div class="modal-tags-grid">
           <span class="modal-tag">🎯 Operations Management</span>
@@ -829,9 +1025,14 @@
           <span class="modal-tag">🛡️ Software Quality Assurance</span>
           <span class="modal-tag">🎬 CapCut Pro Content Workflows</span>
         </div>
-        <div style="display: flex; gap: 0.75rem;">
-          <a href="Resume/Lister Rodriguez_CV.pdf" target="_blank" class="hero-chip-btn highlight">View CV</a>
-          <a href="mailto:listerrodriguez8@gmail.com" class="hero-chip-btn">Contact Me</a>
+        <div style="display: flex; gap: 0.75rem; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+          <button class="modal-back-btn" onclick="closeDetailsModal()" style="padding: 0.45rem 1rem;">
+            ← Back to Portfolio
+          </button>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="Resume/Resume.pdf" target="_blank" class="hero-chip-btn highlight">View CV</a>
+            <a href="mailto:listerrodriguez8@gmail.com" class="hero-chip-btn">Contact Me</a>
+          </div>
         </div>
       </div>
     </div>
@@ -843,7 +1044,7 @@
        CONSTELLATION GRAPH - OBSIDIAN DEEP SPACE VIEW
        ============================================================================== -->
   <div class="constellation-view-wrapper" id="constellationView" style="display: none;">
-    
+
     <!-- Canvas Viewport -->
     <div id="constellationCanvasContainer">
       <canvas id="constellationCanvas"></canvas>
@@ -863,7 +1064,9 @@
     <div class="cg-search-filter-hud">
       <div class="cg-search-box">
         <span class="cg-search-icon">🔍</span>
-        <input type="text" id="cgSearchInput" class="cg-search-input" placeholder="Search skills, projects, tools, experience (e.g. YOLO, Python, n8n, CapCut)..." autocomplete="off" />
+        <input type="text" id="cgSearchInput" class="cg-search-input"
+          placeholder="Search skills, projects, tools, experience (e.g. YOLO, Python, n8n, CapCut)..."
+          autocomplete="off" />
         <button id="cgSearchClear" class="cg-search-clear">&times;</button>
         <span id="cgSearchCount" class="cg-search-count">34 Stars</span>
       </div>
@@ -913,14 +1116,16 @@
             <span>Centering Gravity</span>
             <span id="cgGravityVal" class="cg-control-value">0.0015</span>
           </div>
-          <input type="range" id="cgGravitySlider" class="cg-slider" min="0.0005" max="0.006" step="0.0005" value="0.0015" />
+          <input type="range" id="cgGravitySlider" class="cg-slider" min="0.0005" max="0.006" step="0.0005"
+            value="0.0015" />
         </div>
 
         <div class="cg-control-group">
           <div class="cg-control-label">
             <span>Module Labels</span>
           </div>
-          <select id="cgLabelSelect" class="cg-action-btn" style="width: 100%; text-align: left; padding: 0.4rem 0.6rem; background: rgba(255,255,255,0.06); border-radius: 8px;">
+          <select id="cgLabelSelect" class="cg-action-btn"
+            style="width: 100%; text-align: left; padding: 0.4rem 0.6rem; background: rgba(255,255,255,0.06); border-radius: 8px;">
             <option value="auto" selected>Auto (Zoom & Hubs)</option>
             <option value="always">Always Visible</option>
             <option value="hover">On Hover Only</option>
@@ -1026,32 +1231,273 @@
        INTERACTIVE SCRIPTS
        ============================================================================== -->
   <script>
-    // --- LIGHTBOX DATA & CONTROLS ---
-    const lbWorkflows = [
-      { src: 'photos/AI1.png', title: 'Pipeline 01: AI Content Generation', desc: 'n8n workflow for multi-LLM content generation with Gemini & OpenAI.' },
-      { src: 'photos/AI2.png', title: 'Pipeline 02: Notion Automation Advisor', desc: 'Analyzes recurring tasks and suggests n8n workflow automations.' },
-      { src: 'photos/AI3.png', title: 'Pipeline 03: Slack Bot Assistant', desc: 'Automated employee onboarding quiz, task routing, and SOP delivery.' },
-      { src: 'photos/AI4.png', title: 'Pipeline 04: AI Risk Predictor', desc: 'Scheduled daily workflow running risk models on business KPIs.' },
-      { src: 'photos/AI5.png', title: 'Pipeline 05: Client Onboarding Pipeline', desc: 'Automated channel creation and CRM sync following contract signing.' }
-    ];
+    // --- UNIVERSAL PROJECT & AUTOMATION PREVIEW DATA ---
+    const projectPreviews = {
+      'profile-photo': {
+        title: 'Lister Rodriguez — Formal Portrait',
+        tag: 'Operations Manager & AI Specialist · Malaybalay, PH',
+        images: [
+          { label: 'Studio Portrait (Tuxedo)', src: 'photos/Mypic.jpg' }
+        ],
+        desc: 'Official portrait of Lister Rodriguez. Systems thinker, AI builder, and Operations Manager specializing in autonomous n8n workflows and computer vision architectures.',
+        link: 'Resume/Resume.pdf',
+        linkText: 'Download Official CV ↗'
+      },
+      'coffee-sorter': {
+        title: 'AI Coffee Bean Sorting System',
+        tag: 'Computer Vision & MLOps • YOLOv8 & PyTorch',
+        images: [
+          { label: 'System Overview', src: 'photos/project_coffee_sorter.jpg' },
+          { label: 'Defect Classification', src: 'photos/coffee_bean_ai.jpg' }
+        ],
+        desc: 'Automated defect detection and harvest sorting pipeline utilizing YOLOv8 and TensorFlow. Raspberry Pi IoT integration classifying bean quality defects with high real-time precision.',
+        link: 'https://github.com/leo1233123/coffee-sorter',
+        linkText: 'View on GitHub ↗'
+      },
+      'inventory-portal': {
+        title: 'Reservation & Inventory System',
+        tag: 'Full-Stack MERN Platform',
+        images: [
+          { label: 'Dashboard View', src: 'photos/project_inventory_system.jpg' }
+        ],
+        desc: 'Enterprise reservation portal and computer accessories inventory system featuring JWT authentication, role-based access control, responsive dashboards, and optimized MongoDB queries.',
+        link: 'https://github.com/leo1233123/inventory-portal',
+        linkText: 'View on GitHub ↗'
+      },
+      'jennings-studio': {
+        title: 'JenningsOS Standalone Media Studio & Social Orchestrator',
+        tag: 'n8n Automation · Multi-Account Social Orchestrator',
+        images: [
+          { label: '🖥️ Studio Dashboard UI', src: 'photos/Dashboard.webp' },
+          { label: '⚙️ n8n Engine Blueprint', src: 'photos/Social Media Upload Automation.webp' }
+        ],
+        desc: 'Autonomous social media distribution hub connecting Facebook and LinkedIn accounts. Allows granular multi-page selection and sequential single-click uploads through an integrated composer.',
+        link: 'photos/Social Media Upload Automation.webp',
+        linkText: 'View n8n Engine Blueprint ↗'
+      },
+      'video-pipeline': {
+        title: 'Video Editing & Content Pipeline',
+        tag: '4 Years CapCut Pro & AI Scripting',
+        images: [
+          { label: 'Production Pipeline', src: 'photos/project_video_production.jpg' }
+        ],
+        desc: 'Managed high-volume multi-channel TikTok and YouTube accounts, implementing AI-powered scripting, content ideation, and rapid short-form video releases for international audiences.',
+        link: 'https://casgains.com',
+        linkText: 'Casgains Academy ↗'
+      },
+      'data-annotation': {
+        title: 'AI Data Labeling & Review Pipeline',
+        tag: 'Dataset Quality Assurance & CVAT',
+        images: [
+          { label: 'Dataset Annotation QA', src: 'photos/project_data_annotation.jpg' }
+        ],
+        desc: 'High-precision image annotation and dataset validation pipeline for machine learning models with automated edge-case detection and rigorous quality assurance workflows.',
+        link: 'https://github.com/leo1233123',
+        linkText: 'View Repositories ↗'
+      },
+      'auto-content': {
+        title: 'Pipeline 03: AI Content Generation',
+        tag: 'n8n · Multi-LLM Workflow',
+        images: [
+          { label: 'Workflow Diagram', src: 'photos/AI1.png' }
+        ],
+        desc: 'End-to-end multi-LLM automation using Gemini & OpenAI for prompt ingestion, asset synthesis, and published social scheduling.',
+        link: 'photos/AI1.png',
+        linkText: 'Full Diagram ↗'
+      },
+      'auto-notion': {
+        title: 'Pipeline 04: Notion Automation Advisor',
+        tag: 'n8n · Notion AI Telemetry',
+        images: [
+          { label: 'Workflow Diagram', src: 'photos/AI2.png' }
+        ],
+        desc: 'Parses company workspace events, detects repetitive manual bottlenecks, and proposes automated architectural fixes.',
+        link: 'photos/AI2.png',
+        linkText: 'Full Diagram ↗'
+      },
+      'auto-slack': {
+        title: 'Pipeline 05: Slack Bot Assistant',
+        tag: 'n8n · Slack Bot Onboarding',
+        images: [
+          { label: 'Workflow Diagram', src: 'photos/AI3.png' }
+        ],
+        desc: 'Interactive employee onboarding with real-time quiz validation, SOP distribution, and internal ticket routing.',
+        link: 'photos/AI3.png',
+        linkText: 'Full Diagram ↗'
+      },
+      'auto-risk': {
+        title: 'Pipeline 06: AI Risk Predictor',
+        tag: 'n8n · Scheduled Cron & Heuristics',
+        images: [
+          { label: 'Workflow Diagram', src: 'photos/AI4.png' }
+        ],
+        desc: 'Scheduled daily workflow feeds business data through risk models and generates morning reports.',
+        link: 'photos/AI4.png',
+        linkText: 'Full Diagram ↗'
+      },
+      'auto-client': {
+        title: 'Pipeline 07: Client Onboarding Pipeline',
+        tag: 'n8n · Forms & CRM Automation',
+        images: [
+          { label: 'Workflow Diagram', src: 'photos/AI5.png' }
+        ],
+        desc: 'Automatically provisions private client Slack channels and populates CRM contacts upon form submit.',
+        link: 'photos/AI5.png',
+        linkText: 'Full Diagram ↗'
+      }
+    };
 
-    function openAutoLb(idx) {
-      const item = lbWorkflows[idx] || lbWorkflows[0];
-      const img = document.getElementById('autoLbImg');
-      const cap = document.getElementById('autoLbCaption');
-      const box = document.getElementById('autoLightbox');
-      if (img && cap && box) {
-        img.src = item.src;
-        cap.textContent = item.title + ' — ' + item.desc;
-        box.classList.add('open');
-        document.body.style.overflow = 'hidden';
+    let currentPreviewKey = null;
+    let currentPreviewImgIdx = 0;
+    let isPreviewModalHistoryPushed = false;
+
+    function openPhotoPreview(src, title, desc, link, linkText) {
+      if (!src || src.includes('Mypic.jpg')) {
+        openProjectPreview('profile-photo');
+        return;
+      }
+      const customKey = 'photo-' + Date.now();
+      projectPreviews[customKey] = {
+        title: title || 'Photo Preview',
+        tag: 'Photo View · Lister Rodriguez Portfolio',
+        images: [{ label: 'Preview Photo', src: src }],
+        desc: desc || 'High-resolution photo preview.',
+        link: link || src,
+        linkText: linkText || 'Open Original ↗'
+      };
+      openProjectPreview(customKey);
+    }
+
+    function openProjectPreview(key, imgIdx = 0) {
+      const item = projectPreviews[key] || projectPreviews['jennings-studio'];
+      currentPreviewKey = key;
+      currentPreviewImgIdx = imgIdx;
+
+      const modal = document.getElementById('projectPreviewModal');
+      const titleEl = document.getElementById('previewModalTitle');
+      const tagEl = document.getElementById('previewModalTag');
+      const descEl = document.getElementById('previewModalDesc');
+      const imgEl = document.getElementById('previewModalImg');
+      const linkEl = document.getElementById('previewModalLink');
+      const fullImgEl = document.getElementById('previewModalFullImg');
+      const tabsRow = document.getElementById('previewTabsRow');
+
+      if (!modal || !imgEl) return;
+
+      if (titleEl) titleEl.textContent = item.title;
+      if (tagEl) tagEl.textContent = item.tag;
+      if (descEl) descEl.textContent = item.desc;
+
+      // Setup multi-view tabs if more than 1 image
+      if (tabsRow) {
+        if (item.images && item.images.length > 1) {
+          tabsRow.style.display = 'flex';
+          tabsRow.innerHTML = item.images.map((img, i) => `
+            <button class="preview-tab-btn ${i === imgIdx ? 'active' : ''}" onclick="selectPreviewTab(${i})">
+              ${img.label}
+            </button>
+          `).join('');
+        } else {
+          tabsRow.style.display = 'none';
+          tabsRow.innerHTML = '';
+        }
+      }
+
+      // Set active image
+      const activeImg = item.images[imgIdx] || item.images[0];
+      imgEl.src = activeImg.src;
+      imgEl.alt = item.title;
+
+      if (linkEl) {
+        linkEl.href = item.link || '#';
+        linkEl.innerHTML = `<span>↗</span> ${item.linkText || 'View Details'}`;
+      }
+
+      if (fullImgEl) {
+        fullImgEl.href = activeImg.src;
+      }
+
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+
+      if (!isPreviewModalHistoryPushed) {
+        try {
+          window.history.pushState({ previewModalOpen: true }, '');
+          isPreviewModalHistoryPushed = true;
+        } catch (e) {}
       }
     }
 
-    function closeAutoLb() {
-      const box = document.getElementById('autoLightbox');
-      if (box) box.classList.remove('open');
+    function selectPreviewTab(imgIdx) {
+      if (!currentPreviewKey || !projectPreviews[currentPreviewKey]) return;
+      const item = projectPreviews[currentPreviewKey];
+      currentPreviewImgIdx = imgIdx;
+
+      const imgEl = document.getElementById('previewModalImg');
+      const fullImgEl = document.getElementById('previewModalFullImg');
+      const tabs = document.querySelectorAll('.preview-tab-btn');
+
+      tabs.forEach((tab, i) => tab.classList.toggle('active', i === imgIdx));
+
+      const activeImg = item.images[imgIdx] || item.images[0];
+      if (imgEl) {
+        imgEl.style.opacity = '0.4';
+        imgEl.src = activeImg.src;
+        imgEl.onload = () => { imgEl.style.opacity = '1'; };
+      }
+      if (fullImgEl) {
+        fullImgEl.href = activeImg.src;
+      }
+    }
+
+    function closeProjectPreview(fromPopstate = false) {
+      const modal = document.getElementById('projectPreviewModal');
+      if (modal) {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
       document.body.style.overflow = '';
+
+      if (isPreviewModalHistoryPushed && !fromPopstate) {
+        isPreviewModalHistoryPushed = false;
+        try {
+          window.history.back();
+        } catch (e) {}
+      } else {
+        isPreviewModalHistoryPushed = false;
+      }
+    }
+
+    window.addEventListener('popstate', (e) => {
+      if (isPreviewModalHistoryPushed) {
+        closeProjectPreview(true);
+      }
+      const detailsModal = document.getElementById('detailsModal');
+      if (detailsModal && detailsModal.classList.contains('active')) {
+        closeDetailsModal();
+      }
+    });
+
+    // Backwards-compatible aliases for legacy calls
+    const autoLbKeyMap = [
+      'jennings-studio', // 0
+      'jennings-studio', // 1 (Blueprint)
+      'auto-content',    // 2
+      'auto-notion',     // 3
+      'auto-slack',      // 4
+      'auto-risk',       // 5
+      'auto-client'      // 6
+    ];
+
+    function openAutoLb(idx) {
+      const key = autoLbKeyMap[idx] || 'jennings-studio';
+      const imgIdx = (idx === 1) ? 1 : 0;
+      openProjectPreview(key, imgIdx);
+    }
+
+    function closeAutoLb() {
+      closeProjectPreview();
     }
 
     // --- DECK SWITCHER ---
@@ -1062,66 +1508,66 @@
 
       if (deckIdx === 0) {
         stage.innerHTML = `
-          <div class="fanned-card fanned-card-left" onclick="openAutoLb(0)">
-            <div class="fanned-thumb-wrap"><img src="photos/AI1.png" alt="AI Content" class="fanned-img" /></div>
+          <div class="fanned-card fanned-card-left" onclick="openProjectPreview('jennings-studio', 0)">
+            <div class="fanned-thumb-wrap"><img src="photos/Dashboard.webp" alt="JenningsOS Media Studio" class="fanned-img" /></div>
             <div class="fanned-content">
               <div>
-                <div class="fanned-badge-row"><span class="fanned-pill">n8n · AI</span><span style="font-size:10px; color:#6b7280;">01</span></div>
+                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Standalone Dashboard</span><span style="font-size:10px; color:#6b7280;">Flagship 01</span></div>
+                <h4 class="fanned-title">JenningsOS Media Studio</h4>
+                <p class="fanned-desc">Autonomous multi-account social dashboard. Connects Facebook & LinkedIn accounts with multi-page selection & Composer.</p>
+              </div>
+            </div>
+          </div>
+          <div class="fanned-card fanned-card-center" onclick="openProjectPreview('jennings-studio', 1)">
+            <div class="fanned-thumb-wrap"><img src="photos/Social Media Upload Automation.webp" alt="Social Upload Automation" class="fanned-img" /></div>
+            <div class="fanned-content">
+              <div>
+                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Production Engine</span><span style="font-size:10px; color:#6b7280;">Engine 02</span></div>
+                <h4 class="fanned-title">Social Upload Automation</h4>
+                <p class="fanned-desc">Complex n8n workflow orchestrating OAuth2 tokens, page pickers, webhooks, and sequential multi-page API publishing.</p>
+              </div>
+            </div>
+          </div>
+          <div class="fanned-card fanned-card-right" onclick="openProjectPreview('auto-content')">
+            <div class="fanned-thumb-wrap"><img src="photos/AI1.png" alt="AI Content Generation" class="fanned-img" /></div>
+            <div class="fanned-content">
+              <div>
+                <div class="fanned-badge-row"><span class="fanned-pill">n8n · AI Workflow</span><span style="font-size:10px; color:#6b7280;">Pipeline 03</span></div>
                 <h4 class="fanned-title">AI Content Generation</h4>
-                <p class="fanned-desc">End-to-end multi-LLM automation using Gemini & OpenAI for prompt ingestion and publishing.</p>
-              </div>
-            </div>
-          </div>
-          <div class="fanned-card fanned-card-center" onclick="openAutoLb(1)">
-            <div class="fanned-thumb-wrap"><img src="photos/AI2.png" alt="Notion Advisor" class="fanned-img" /></div>
-            <div class="fanned-content">
-              <div>
-                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Notion</span><span style="font-size:10px; color:#6b7280;">02</span></div>
-                <h4 class="fanned-title">Notion Automation Advisor</h4>
-                <p class="fanned-desc">Parses company workspace events, detects repetitive bottlenecks, and proposes automated fixes.</p>
-              </div>
-            </div>
-          </div>
-          <div class="fanned-card fanned-card-right" onclick="openAutoLb(2)">
-            <div class="fanned-thumb-wrap"><img src="photos/AI3.png" alt="Slack Bot" class="fanned-img" /></div>
-            <div class="fanned-content">
-              <div>
-                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Slack</span><span style="font-size:10px; color:#6b7280;">03</span></div>
-                <h4 class="fanned-title">Slack Bot Assistant</h4>
-                <p class="fanned-desc">Interactive employee onboarding with real-time quiz validation and SOP distribution.</p>
+                <p class="fanned-desc">End-to-end multi-LLM automation using Gemini & OpenAI for prompt ingestion, asset synthesis, and published social scheduling.</p>
               </div>
             </div>
           </div>
         `;
       } else {
         stage.innerHTML = `
-          <div class="fanned-card fanned-card-left" onclick="openAutoLb(3)">
-            <div class="fanned-thumb-wrap"><img src="photos/AI4.png" alt="AI Risk Predictor" class="fanned-img" /></div>
+          <div class="fanned-card fanned-card-left" onclick="openProjectPreview('auto-notion')">
+            <div class="fanned-thumb-wrap"><img src="photos/AI2.png" alt="Notion Advisor" class="fanned-img" /></div>
             <div class="fanned-content">
               <div>
-                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Scheduled</span><span style="font-size:10px; color:#6b7280;">04</span></div>
-                <h4 class="fanned-title">AI Risk Predictor</h4>
-                <p class="fanned-desc">Scheduled daily workflow feeds business data through risk models and generates morning reports.</p>
+                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Notion AI</span><span style="font-size:10px; color:#6b7280;">Pipeline 04</span></div>
+                <h4 class="fanned-title">Notion Automation Advisor</h4>
+                <p class="fanned-desc">Parses company workspace events, detects repetitive manual bottlenecks, and proposes automated architectural fixes.</p>
               </div>
             </div>
           </div>
-          <div class="fanned-card fanned-card-center" onclick="openAutoLb(4)">
+          <div class="fanned-card fanned-card-center" onclick="openProjectPreview('auto-slack')">
+            <div class="fanned-thumb-wrap"><img src="photos/AI3.png" alt="Slack Bot" class="fanned-img" /></div>
+            <div class="fanned-content">
+              <div>
+                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Slack Bot</span><span style="font-size:10px; color:#6b7280;">Pipeline 05</span></div>
+                <h4 class="fanned-title">Slack Bot Assistant</h4>
+                <p class="fanned-desc">Interactive employee onboarding with real-time quiz validation, SOP distribution, and internal ticket routing.</p>
+              </div>
+            </div>
+          </div>
+          <div class="fanned-card fanned-card-right" onclick="openProjectPreview('auto-client')">
             <div class="fanned-thumb-wrap"><img src="photos/AI5.png" alt="Client Onboarding" class="fanned-img" /></div>
             <div class="fanned-content">
               <div>
-                <div class="fanned-badge-row"><span class="fanned-pill">n8n · Forms & CRM</span><span style="font-size:10px; color:#6b7280;">05</span></div>
+                <div class="fanned-badge-row"><span class="fanned-pill">n8n · CRM & Slack</span><span style="font-size:10px; color:#6b7280;">Pipeline 07</span></div>
                 <h4 class="fanned-title">Client Onboarding Pipeline</h4>
-                <p class="fanned-desc">Automatically provisions client Slack channels and populates CRM contacts upon form submit.</p>
-              </div>
-            </div>
-          </div>
-          <div class="fanned-card fanned-card-right" onclick="openAutoLb(0)">
-            <div class="fanned-thumb-wrap"><img src="photos/AI1.png" alt="AI Content" class="fanned-img" /></div>
-            <div class="fanned-content">
-              <div>
-                <div class="fanned-badge-row"><span class="fanned-pill">n8n · AI</span><span style="font-size:10px; color:#6b7280;">01</span></div>
-                <h4 class="fanned-title">AI Content Generation</h4>
-                <p class="fanned-desc">End-to-end multi-LLM automation using Gemini & OpenAI for prompt ingestion and publishing.</p>
+                <p class="fanned-desc">Automatically provisions private client Slack channels and populates CRM contacts upon form submit.</p>
               </div>
             </div>
           </div>
@@ -1149,7 +1595,7 @@
     // --- ESCAPE KEY LISTENER ---
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        closeAutoLb();
+        closeProjectPreview();
         closeDetailsModal();
       }
     });
@@ -1178,7 +1624,7 @@
 
     // --- SMOOTH SCROLL FOR IN-PAGE ANCHORS ---
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
+      anchor.addEventListener('click', function (e) {
         const href = this.getAttribute('href');
         if (href && href !== '#' && href.startsWith('#')) {
           const target = document.querySelector(href);
@@ -1195,4 +1641,5 @@
   <script src="constellation-graph.js"></script>
 
 </body>
+
 </html>
